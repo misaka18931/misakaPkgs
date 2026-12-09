@@ -25,13 +25,13 @@
 
 buildPythonPackage rec {
   pname = "ida-hcli";
-  version = "0.29.1";
+  version = "0.29.2";
 
   src = fetchFromGitHub {
     owner = "HexRaysSA";
     repo = "ida-hcli";
     rev = "v${version}";
-    hash = "sha256-XeXXhRpe23ewZMzxjCEUz0hQ9UFXRlaMBoutE/tjea8=";
+    hash = "sha256-GiZXrjvi4gAtaVhPqvHDWIw9oESow4K3qVyUuoj3sO0=";
   };
 
   pyproject = true;
