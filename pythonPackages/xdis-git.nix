@@ -1,10 +1,10 @@
 pkgs: xdis: xdis.overrideAttrs (prev:
   {
-    version = "6.3.1-unstable-2026-12-26";
+    version = "6.3.1-unstable-2026-12-27";
     src = pkgs.fetchFromGitHub {
       owner = "rocky";
       repo = "python-xdis";
-      rev = "cca9cad11fac1e81012dd6411690a7f443da7576";
-      hash = "sha256-oSOj3QvVrfBCmiH8BM3L+syfXBaUrFTN22KGjt8YfiM=";
+      rev = "78320769ea404822aff5340ea98ccb39d4821d2d";
+      hash = "sha256-r98uUaZ/Th3AdHPy7f1vU9c5rEwzXiCTzQPEE+lImKI=";
     };
 })
