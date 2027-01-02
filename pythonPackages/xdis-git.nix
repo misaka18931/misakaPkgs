@@ -4,7 +4,7 @@ pkgs: xdis: xdis.overrideAttrs (prev:
     src = pkgs.fetchFromGitHub {
       owner = "rocky";
       repo = "python-xdis";
-      rev = "e4a9618afad305fbd9812fbd0ee82517e772f767";
-      hash = "sha256-UhbI3kuRJk8s2z+1c5BDpRfBFVBfAntmTEmnDJ5+ow0=";
+      rev = "ff521b54957cb81814c5b2779b39a0bfeb4b3eb0";
+      hash = "sha256-Fmedp/x/KSkZBVGrBKS19L5X+6+dpt32x4STT74Vu7M=";
     };
 })
